@@ -9,17 +9,17 @@
       "lng": 121.3667,
       "marine": true,
       "current": {
-        "time": "2026-12-04T00:00",
-        "temperatureC": 27.5,
-        "humidityPct": 83,
+        "time": "2026-12-04T00:30",
+        "temperatureC": 27.7,
+        "humidityPct": 81,
         "weatherCode": 51,
         "weatherText": "Light drizzle",
-        "windKmh": 31.2,
-        "windDirDeg": 44,
+        "windKmh": 31.7,
+        "windDirDeg": 45,
         "precipMm": 0.03,
-        "waveHeightM": 1.08,
+        "waveHeightM": 1.1,
         "wavePeriodS": 4,
-        "waveDirDeg": 50
+        "waveDirDeg": 52
       },
       "daily": [
         {
@@ -83,17 +83,17 @@
       "lng": 120.7886,
       "marine": true,
       "current": {
-        "time": "2026-12-04T00:00",
+        "time": "2026-12-04T00:30",
         "temperatureC": 25.7,
         "humidityPct": 85,
         "weatherCode": 3,
         "weatherText": "Overcast",
-        "windKmh": 20.8,
+        "windKmh": 20.4,
         "windDirDeg": 69,
         "precipMm": 0,
         "waveHeightM": 0.44,
         "wavePeriodS": 3,
-        "waveDirDeg": 90
+        "waveDirDeg": 91
       },
       "daily": [
         {
@@ -157,13 +157,13 @@
       "lng": 121.0327,
       "marine": false,
       "current": {
-        "time": "2026-12-04T00:00",
-        "temperatureC": 26.4,
+        "time": "2026-12-04T00:30",
+        "temperatureC": 26.3,
         "humidityPct": 86,
         "weatherCode": 3,
         "weatherText": "Overcast",
-        "windKmh": 9,
-        "windDirDeg": 92,
+        "windKmh": 9.1,
+        "windDirDeg": 97,
         "precipMm": 0,
         "waveHeightM": null,
         "wavePeriodS": null,
@@ -231,13 +231,13 @@
       "lng": 120.882,
       "marine": false,
       "current": {
-        "time": "2026-12-04T00:00",
+        "time": "2026-12-04T00:30",
         "temperatureC": 26,
         "humidityPct": 86,
         "weatherCode": 3,
         "weatherText": "Overcast",
-        "windKmh": 17.6,
-        "windDirDeg": 89,
+        "windKmh": 17.8,
+        "windDirDeg": 90,
         "precipMm": 0,
         "waveHeightM": null,
         "wavePeriodS": null,
@@ -297,10 +297,10 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-03T16:13:19.430Z",
+  "lastUpdated": "2026-12-03T16:35:03.897Z",
   "timezone": "Asia/Manila",
   "cycloneActive": false,
-  "summary": "Semirara is light drizzle at 28°C, wind 31 km/h, waves 1.1 m. Calaca is overcast at 26°C, wind 21 km/h, waves 0.4 m. Makati is overcast at 26°C, wind 9 km/h. General Trias is overcast at 26°C, wind 18 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
+  "summary": "Semirara is light drizzle at 28°C, wind 32 km/h, waves 1.1 m. Calaca is overcast at 26°C, wind 20 km/h, waves 0.4 m. Makati is overcast at 26°C, wind 9 km/h. General Trias is overcast at 26°C, wind 18 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
   "summarySource": "template",
   "systems": [],
   "sources": [
