@@ -1,0 +1,351 @@
+{
+  "sites": [
+    {
+      "id": "semirara",
+      "short": "Semirara",
+      "name": "Semirara Island, Antique",
+      "role": "Coal mine & port",
+      "lat": 12.05972,
+      "lng": 121.3667,
+      "marine": true,
+      "current": {
+        "time": "2026-12-04T00:00",
+        "temperatureC": 27.5,
+        "humidityPct": 83,
+        "weatherCode": 51,
+        "weatherText": "Light drizzle",
+        "windKmh": 31.2,
+        "windDirDeg": 44,
+        "precipMm": 0.03,
+        "waveHeightM": 1.08,
+        "wavePeriodS": 4,
+        "waveDirDeg": 50
+      },
+      "daily": [
+        {
+          "date": "2026-12-04",
+          "weatherCode": 55,
+          "weatherText": "Heavy drizzle",
+          "tempMaxC": 29,
+          "tempMinC": 25.4,
+          "precipMm": 9.2,
+          "windMaxKmh": 35.5,
+          "waveMaxM": 1.28
+        },
+        {
+          "date": "2026-12-05",
+          "weatherCode": 53,
+          "weatherText": "Drizzle",
+          "tempMaxC": 30,
+          "tempMinC": 26.5,
+          "precipMm": 2.3,
+          "windMaxKmh": 31.7,
+          "waveMaxM": 1.12
+        },
+        {
+          "date": "2026-12-06",
+          "weatherCode": 53,
+          "weatherText": "Drizzle",
+          "tempMaxC": 30.4,
+          "tempMinC": 26.7,
+          "precipMm": 3,
+          "windMaxKmh": 29,
+          "waveMaxM": 0.92
+        },
+        {
+          "date": "2026-12-07",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 30.2,
+          "tempMinC": 27.3,
+          "precipMm": 1.3,
+          "windMaxKmh": 31.8,
+          "waveMaxM": 0.9
+        },
+        {
+          "date": "2026-12-08",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 30.3,
+          "tempMinC": 25.8,
+          "precipMm": 0.9,
+          "windMaxKmh": 31.8,
+          "waveMaxM": 0.94
+        }
+      ]
+    },
+    {
+      "id": "calaca",
+      "short": "Calaca",
+      "name": "Calaca, Batangas",
+      "role": "Power plant",
+      "lat": 13.9303,
+      "lng": 120.7886,
+      "marine": true,
+      "current": {
+        "time": "2026-12-04T00:00",
+        "temperatureC": 25.7,
+        "humidityPct": 85,
+        "weatherCode": 3,
+        "weatherText": "Overcast",
+        "windKmh": 20.8,
+        "windDirDeg": 69,
+        "precipMm": 0,
+        "waveHeightM": 0.44,
+        "wavePeriodS": 3,
+        "waveDirDeg": 90
+      },
+      "daily": [
+        {
+          "date": "2026-12-04",
+          "weatherCode": 53,
+          "weatherText": "Drizzle",
+          "tempMaxC": 31.1,
+          "tempMinC": 25.1,
+          "precipMm": 1.3,
+          "windMaxKmh": 24.6,
+          "waveMaxM": 0.72
+        },
+        {
+          "date": "2026-12-05",
+          "weatherCode": 53,
+          "weatherText": "Drizzle",
+          "tempMaxC": 30.8,
+          "tempMinC": 25.1,
+          "precipMm": 1.9,
+          "windMaxKmh": 23.8,
+          "waveMaxM": 0.66
+        },
+        {
+          "date": "2026-12-06",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 31.2,
+          "tempMinC": 24.9,
+          "precipMm": 0.3,
+          "windMaxKmh": 21.8,
+          "waveMaxM": 0.64
+        },
+        {
+          "date": "2026-12-07",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 32.4,
+          "tempMinC": 24.4,
+          "precipMm": 0,
+          "windMaxKmh": 21.6,
+          "waveMaxM": 0.66
+        },
+        {
+          "date": "2026-12-08",
+          "weatherCode": 53,
+          "weatherText": "Drizzle",
+          "tempMaxC": 31,
+          "tempMinC": 24.2,
+          "precipMm": 3.3,
+          "windMaxKmh": 18.4,
+          "waveMaxM": 0.48
+        }
+      ]
+    },
+    {
+      "id": "makati",
+      "short": "Makati",
+      "name": "Makati City",
+      "role": "Corporate HQ, Makati City",
+      "lat": 14.5503,
+      "lng": 121.0327,
+      "marine": false,
+      "current": {
+        "time": "2026-12-04T00:00",
+        "temperatureC": 26.4,
+        "humidityPct": 86,
+        "weatherCode": 3,
+        "weatherText": "Overcast",
+        "windKmh": 9,
+        "windDirDeg": 92,
+        "precipMm": 0,
+        "waveHeightM": null,
+        "wavePeriodS": null,
+        "waveDirDeg": null
+      },
+      "daily": [
+        {
+          "date": "2026-12-04",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 30.5,
+          "tempMinC": 25.9,
+          "precipMm": 0.3,
+          "windMaxKmh": 21.1,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-05",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 30.8,
+          "tempMinC": 25.8,
+          "precipMm": 0,
+          "windMaxKmh": 19.1,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-06",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 31.6,
+          "tempMinC": 25.7,
+          "precipMm": 0,
+          "windMaxKmh": 19.7,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-07",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 31.8,
+          "tempMinC": 24.7,
+          "precipMm": 0,
+          "windMaxKmh": 19.7,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-08",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 33,
+          "tempMinC": 24.4,
+          "precipMm": 1.2,
+          "windMaxKmh": 16.1,
+          "waveMaxM": null
+        }
+      ]
+    },
+    {
+      "id": "general-trias",
+      "short": "General Trias",
+      "name": "General Trias, Cavite",
+      "role": "CALABARZON",
+      "lat": 14.387,
+      "lng": 120.882,
+      "marine": false,
+      "current": {
+        "time": "2026-12-04T00:00",
+        "temperatureC": 26,
+        "humidityPct": 86,
+        "weatherCode": 3,
+        "weatherText": "Overcast",
+        "windKmh": 17.6,
+        "windDirDeg": 89,
+        "precipMm": 0,
+        "waveHeightM": null,
+        "wavePeriodS": null,
+        "waveDirDeg": null
+      },
+      "daily": [
+        {
+          "date": "2026-12-04",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 30.4,
+          "tempMinC": 25.5,
+          "precipMm": 1.1,
+          "windMaxKmh": 26.1,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-05",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 30.5,
+          "tempMinC": 25.5,
+          "precipMm": 0.2,
+          "windMaxKmh": 24.7,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-06",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 31.3,
+          "tempMinC": 25.5,
+          "precipMm": 0,
+          "windMaxKmh": 23.6,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-07",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 31.5,
+          "tempMinC": 25.1,
+          "precipMm": 0,
+          "windMaxKmh": 22.2,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-08",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 32.5,
+          "tempMinC": 24.1,
+          "precipMm": 2.1,
+          "windMaxKmh": 17.5,
+          "waveMaxM": null
+        }
+      ]
+    }
+  ],
+  "lastUpdated": "2026-12-03T16:13:19.430Z",
+  "timezone": "Asia/Manila",
+  "cycloneActive": false,
+  "summary": "Semirara is light drizzle at 28°C, wind 31 km/h, waves 1.1 m. Calaca is overcast at 26°C, wind 21 km/h, waves 0.4 m. Makati is overcast at 26°C, wind 9 km/h. General Trias is overcast at 26°C, wind 18 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
+  "summarySource": "template",
+  "systems": [],
+  "sources": [
+    {
+      "name": "Open-Meteo",
+      "url": "https://open-meteo.com/",
+      "ok": true,
+      "note": "Semirara, Calaca, Makati, and General Trias"
+    },
+    {
+      "name": "Open-Meteo Marine",
+      "url": "https://open-meteo.com/",
+      "ok": true,
+      "note": "Waves at Semirara and Calaca"
+    },
+    {
+      "name": "JMA",
+      "url": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
+      "ok": true,
+      "note": "No active JMA tropical cyclones"
+    },
+    {
+      "name": "JTWC RSS",
+      "url": "https://www.metoc.navy.mil/jtwc/rss/jtwc.rss",
+      "ok": true,
+      "note": "Northwest Pacific warning feed"
+    },
+    {
+      "name": "JTWC ABPW",
+      "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
+      "ok": true,
+      "note": "Significant tropical weather advisory"
+    },
+    {
+      "name": "GDACS",
+      "url": "https://www.gdacs.org/",
+      "ok": false,
+      "note": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
+    }
+  ],
+  "credits": [
+    "Open-Meteo",
+    "Japan Meteorological Agency",
+    "Joint Typhoon Warning Center",
+    "Global Disaster Alert and Coordination System, GDACS",
+    "PAGASA via the public @dost_pagasa timeline (not an automated data source)"
+  ]
+}
