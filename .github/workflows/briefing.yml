@@ -1,0 +1,40 @@
+name: Update SMPC briefing
+
+on:
+  schedule:
+    # Every 4 hours. 23:00 and 11:00 UTC are 7:00 AM and 7:00 PM Philippine time.
+    - cron: "0 3,7,11,15,19,23 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: semirara-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - name: Fetch feeds and write briefing JSON
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+        run: node scripts/build-briefing.mjs
+      - name: Commit when the briefing changed
+        run: |
+          if git diff --quiet -- public/briefing.json; then
+            echo "No briefing change to commit."
+            exit 0
+          fi
+          git config user.name "h2c-briefing"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/briefing.json
+          git commit -m "Update SMPC site briefing"
+          git push
