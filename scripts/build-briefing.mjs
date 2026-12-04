@@ -299,6 +299,7 @@ const publish = shouldPublish({
   eventName: process.env.GITHUB_EVENT_NAME || "",
   inActions: process.env.GITHUB_ACTIONS === "true",
   cycloneActive: draft.cycloneActive === true || (cycloneFeedsFailed && previous?.cycloneActive === true),
+  ageHours: previous?.lastUpdated ? (Date.now() - Date.parse(previous.lastUpdated)) / 3_600_000 : Infinity,
 });
 
 if (!publish) {

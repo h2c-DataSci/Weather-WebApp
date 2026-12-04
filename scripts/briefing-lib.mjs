@@ -241,9 +241,15 @@ export function parseGdacs(payload) {
   return systemsFromPoints(points);
 }
 
-export function shouldPublish({ utcHour, eventName, inActions, cycloneActive }) {
+/**
+ * GitHub can start scheduled runs hours late or skip them, so a publish slot
+ * is a window, not one exact hour: 7 PM slot = 11–14 UTC, 7 AM slot = 23–02 UTC.
+ * A briefing older than 12 hours (a missed slot) is always refreshed.
+ */
+export function shouldPublish({ utcHour, eventName, inActions, cycloneActive, ageHours }) {
   if (!inActions || eventName === "workflow_dispatch") return true;
-  if (utcHour === 11 || utcHour === 23) return true;
+  if ((utcHour >= 11 && utcHour <= 14) || utcHour === 23 || utcHour <= 2) return true;
+  if (typeof ageHours === "number" && ageHours >= 12) return true;
   return cycloneActive === true;
 }
 

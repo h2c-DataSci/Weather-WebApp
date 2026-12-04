@@ -132,4 +132,8 @@ test("7AM and 7PM PHT always publish; other slots publish only if a cyclone is a
   assert.equal(shouldPublish({ utcHour: 15, eventName: "schedule", inActions: true, cycloneActive: true }), true);
   assert.equal(shouldPublish({ utcHour: 3, eventName: "workflow_dispatch", inActions: true, cycloneActive: false }), true);
   assert.equal(shouldPublish({ utcHour: 3, eventName: "", inActions: false, cycloneActive: false }), true);
+  assert.equal(shouldPublish({ utcHour: 13, eventName: "schedule", inActions: true, cycloneActive: false, ageHours: 2 }), true);
+  assert.equal(shouldPublish({ utcHour: 1, eventName: "schedule", inActions: true, cycloneActive: false, ageHours: 2 }), true);
+  assert.equal(shouldPublish({ utcHour: 7, eventName: "schedule", inActions: true, cycloneActive: false, ageHours: 5 }), false);
+  assert.equal(shouldPublish({ utcHour: 9, eventName: "schedule", inActions: true, cycloneActive: false, ageHours: 17 }), true);
 });
