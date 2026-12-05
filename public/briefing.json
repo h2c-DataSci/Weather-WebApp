@@ -9,68 +9,68 @@
       "lng": 121.3667,
       "marine": true,
       "current": {
-        "time": "2026-12-04T20:00",
-        "temperatureC": 28.8,
-        "humidityPct": 75,
-        "weatherCode": 3,
-        "weatherText": "Overcast",
-        "windKmh": 25,
-        "windDirDeg": 62,
-        "precipMm": 0,
-        "waveHeightM": 0.88,
-        "wavePeriodS": 3.85,
-        "waveDirDeg": 75
+        "time": "2026-12-05T11:45",
+        "temperatureC": 30.1,
+        "humidityPct": 66,
+        "weatherCode": 51,
+        "weatherText": "Light drizzle",
+        "windKmh": 32.5,
+        "windDirDeg": 76,
+        "precipMm": 0.05,
+        "waveHeightM": 1.06,
+        "wavePeriodS": 4.15,
+        "waveDirDeg": 69
       },
       "daily": [
         {
-          "date": "2026-12-04",
-          "weatherCode": 53,
-          "weatherText": "Drizzle",
-          "tempMaxC": 30.3,
-          "tempMinC": 25.9,
-          "precipMm": 2.6,
-          "windMaxKmh": 37.5,
-          "waveMaxM": 1.2
-        },
-        {
           "date": "2026-12-05",
-          "weatherCode": 51,
-          "weatherText": "Light drizzle",
-          "tempMaxC": 30.8,
-          "tempMinC": 27.3,
-          "precipMm": 1,
-          "windMaxKmh": 30.7,
-          "waveMaxM": 1.12
+          "weatherCode": 55,
+          "weatherText": "Heavy drizzle",
+          "tempMaxC": 30.1,
+          "tempMinC": 27.2,
+          "precipMm": 4.1,
+          "windMaxKmh": 33.1,
+          "waveMaxM": 1.08
         },
         {
           "date": "2026-12-06",
           "weatherCode": 51,
           "weatherText": "Light drizzle",
           "tempMaxC": 30.4,
-          "tempMinC": 27.5,
-          "precipMm": 0.9,
-          "windMaxKmh": 29.8,
-          "waveMaxM": 0.94
+          "tempMinC": 27.1,
+          "precipMm": 0.8,
+          "windMaxKmh": 30.1,
+          "waveMaxM": 0.92
         },
         {
           "date": "2026-12-07",
           "weatherCode": 51,
           "weatherText": "Light drizzle",
-          "tempMaxC": 30.6,
+          "tempMaxC": 30.1,
           "tempMinC": 27.4,
-          "precipMm": 1.2,
-          "windMaxKmh": 30.8,
-          "waveMaxM": 0.9
+          "precipMm": 0.3,
+          "windMaxKmh": 33,
+          "waveMaxM": 0.94
         },
         {
           "date": "2026-12-08",
           "weatherCode": 51,
           "weatherText": "Light drizzle",
-          "tempMaxC": 30.4,
-          "tempMinC": 26.7,
-          "precipMm": 0.9,
-          "windMaxKmh": 34,
-          "waveMaxM": 0.92
+          "tempMaxC": 30,
+          "tempMinC": 27.1,
+          "precipMm": 1.3,
+          "windMaxKmh": 34.2,
+          "waveMaxM": 0.98
+        },
+        {
+          "date": "2026-12-09",
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 29.9,
+          "tempMinC": 27.1,
+          "precipMm": 0.3,
+          "windMaxKmh": 34.2,
+          "waveMaxM": 0.98
         }
       ]
     },
@@ -83,68 +83,68 @@
       "lng": 120.7886,
       "marine": true,
       "current": {
-        "time": "2026-12-04T20:00",
-        "temperatureC": 26.4,
-        "humidityPct": 80,
-        "weatherCode": 3,
-        "weatherText": "Overcast",
-        "windKmh": 18,
-        "windDirDeg": 69,
-        "precipMm": 0,
-        "waveHeightM": 0.52,
-        "wavePeriodS": 3.1,
-        "waveDirDeg": 97
+        "time": "2026-12-05T11:45",
+        "temperatureC": 27.5,
+        "humidityPct": 79,
+        "weatherCode": 51,
+        "weatherText": "Light drizzle",
+        "windKmh": 16.9,
+        "windDirDeg": 91,
+        "precipMm": 0.08,
+        "waveHeightM": 0.76,
+        "wavePeriodS": 3.55,
+        "waveDirDeg": 115
       },
       "daily": [
         {
-          "date": "2026-12-04",
-          "weatherCode": 53,
-          "weatherText": "Drizzle",
-          "tempMaxC": 30.5,
-          "tempMinC": 25.4,
-          "precipMm": 1,
-          "windMaxKmh": 24.5,
-          "waveMaxM": 0.72
-        },
-        {
           "date": "2026-12-05",
-          "weatherCode": 51,
-          "weatherText": "Light drizzle",
-          "tempMaxC": 32,
-          "tempMinC": 25,
-          "precipMm": 1.1,
-          "windMaxKmh": 22.7,
-          "waveMaxM": 0.7
+          "weatherCode": 55,
+          "weatherText": "Heavy drizzle",
+          "tempMaxC": 29.3,
+          "tempMinC": 25.2,
+          "precipMm": 3.6,
+          "windMaxKmh": 25.9,
+          "waveMaxM": 0.76
         },
         {
           "date": "2026-12-06",
           "weatherCode": 3,
           "weatherText": "Overcast",
-          "tempMaxC": 31.9,
+          "tempMaxC": 32,
           "tempMinC": 25.1,
           "precipMm": 0,
-          "windMaxKmh": 21.6,
-          "waveMaxM": 0.7
+          "windMaxKmh": 22.8,
+          "waveMaxM": 0.64
         },
         {
           "date": "2026-12-07",
           "weatherCode": 3,
           "weatherText": "Overcast",
-          "tempMaxC": 31.7,
-          "tempMinC": 24.9,
+          "tempMaxC": 32.6,
+          "tempMinC": 24.8,
           "precipMm": 0,
-          "windMaxKmh": 23.2,
-          "waveMaxM": 0.64
+          "windMaxKmh": 22.1,
+          "waveMaxM": 0.56
         },
         {
           "date": "2026-12-08",
           "weatherCode": 51,
           "weatherText": "Light drizzle",
-          "tempMaxC": 31.5,
+          "tempMaxC": 31.9,
           "tempMinC": 24.8,
-          "precipMm": 1.5,
-          "windMaxKmh": 19.7,
-          "waveMaxM": 0.46
+          "precipMm": 1.4,
+          "windMaxKmh": 22.5,
+          "waveMaxM": 0.52
+        },
+        {
+          "date": "2026-12-09",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 32.9,
+          "tempMinC": 24.7,
+          "precipMm": 0,
+          "windMaxKmh": 20.1,
+          "waveMaxM": 0.64
         }
       ]
     },
@@ -157,13 +157,13 @@
       "lng": 121.0327,
       "marine": false,
       "current": {
-        "time": "2026-12-04T20:00",
-        "temperatureC": 27,
-        "humidityPct": 81,
-        "weatherCode": 3,
-        "weatherText": "Overcast",
-        "windKmh": 13.9,
-        "windDirDeg": 95,
+        "time": "2026-12-05T11:45",
+        "temperatureC": 30.9,
+        "humidityPct": 60,
+        "weatherCode": 2,
+        "weatherText": "Partly cloudy",
+        "windKmh": 22.2,
+        "windDirDeg": 99,
         "precipMm": 0,
         "waveHeightM": null,
         "wavePeriodS": null,
@@ -171,23 +171,13 @@
       },
       "daily": [
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "weatherCode": 51,
           "weatherText": "Light drizzle",
-          "tempMaxC": 30.4,
-          "tempMinC": 26,
-          "precipMm": 0.4,
-          "windMaxKmh": 20.9,
-          "waveMaxM": null
-        },
-        {
-          "date": "2026-12-05",
-          "weatherCode": 3,
-          "weatherText": "Overcast",
-          "tempMaxC": 31.2,
+          "tempMaxC": 31.3,
           "tempMinC": 26.1,
-          "precipMm": 0,
-          "windMaxKmh": 20.9,
+          "precipMm": 0.4,
+          "windMaxKmh": 22.4,
           "waveMaxM": null
         },
         {
@@ -195,29 +185,39 @@
           "weatherCode": 3,
           "weatherText": "Overcast",
           "tempMaxC": 31.9,
-          "tempMinC": 26.1,
+          "tempMinC": 26,
           "precipMm": 0,
-          "windMaxKmh": 19.5,
+          "windMaxKmh": 19,
           "waveMaxM": null
         },
         {
           "date": "2026-12-07",
-          "weatherCode": 2,
-          "weatherText": "Partly cloudy",
-          "tempMaxC": 32.2,
-          "tempMinC": 24.5,
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 32.4,
+          "tempMinC": 24.3,
           "precipMm": 0,
-          "windMaxKmh": 19.2,
+          "windMaxKmh": 19.7,
           "waveMaxM": null
         },
         {
           "date": "2026-12-08",
-          "weatherCode": 1,
-          "weatherText": "Mainly clear",
-          "tempMaxC": 33.3,
-          "tempMinC": 24.8,
+          "weatherCode": 51,
+          "weatherText": "Light drizzle",
+          "tempMaxC": 33.2,
+          "tempMinC": 25,
+          "precipMm": 0.1,
+          "windMaxKmh": 18.6,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-09",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 33,
+          "tempMinC": 25.2,
           "precipMm": 0,
-          "windMaxKmh": 17.7,
+          "windMaxKmh": 19.4,
           "waveMaxM": null
         }
       ]
@@ -231,13 +231,13 @@
       "lng": 120.882,
       "marine": false,
       "current": {
-        "time": "2026-12-04T20:00",
-        "temperatureC": 26.4,
-        "humidityPct": 83,
-        "weatherCode": 3,
-        "weatherText": "Overcast",
-        "windKmh": 18.6,
-        "windDirDeg": 84,
+        "time": "2026-12-05T11:45",
+        "temperatureC": 30.4,
+        "humidityPct": 64,
+        "weatherCode": 2,
+        "weatherText": "Partly cloudy",
+        "windKmh": 25.3,
+        "windDirDeg": 94,
         "precipMm": 0,
         "waveHeightM": null,
         "wavePeriodS": null,
@@ -245,23 +245,13 @@
       },
       "daily": [
         {
-          "date": "2026-12-04",
-          "weatherCode": 51,
-          "weatherText": "Light drizzle",
-          "tempMaxC": 30.4,
-          "tempMinC": 25.6,
-          "precipMm": 0.7,
-          "windMaxKmh": 25.9,
-          "waveMaxM": null
-        },
-        {
           "date": "2026-12-05",
           "weatherCode": 51,
           "weatherText": "Light drizzle",
-          "tempMaxC": 30.8,
-          "tempMinC": 25.5,
-          "precipMm": 0.2,
-          "windMaxKmh": 25,
+          "tempMaxC": 30.6,
+          "tempMinC": 25.6,
+          "precipMm": 0.5,
+          "windMaxKmh": 26.8,
           "waveMaxM": null
         },
         {
@@ -269,38 +259,48 @@
           "weatherCode": 3,
           "weatherText": "Overcast",
           "tempMaxC": 31.4,
-          "tempMinC": 25.7,
+          "tempMinC": 25.8,
           "precipMm": 0,
-          "windMaxKmh": 23.5,
+          "windMaxKmh": 23.4,
           "waveMaxM": null
         },
         {
           "date": "2026-12-07",
-          "weatherCode": 2,
-          "weatherText": "Partly cloudy",
-          "tempMaxC": 31.9,
-          "tempMinC": 24.9,
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 32.1,
+          "tempMinC": 24.7,
           "precipMm": 0,
-          "windMaxKmh": 23.1,
+          "windMaxKmh": 22.9,
           "waveMaxM": null
         },
         {
           "date": "2026-12-08",
           "weatherCode": 1,
           "weatherText": "Mainly clear",
-          "tempMaxC": 33.3,
-          "tempMinC": 24.6,
+          "tempMaxC": 33.2,
+          "tempMinC": 24.9,
           "precipMm": 0,
-          "windMaxKmh": 20.5,
+          "windMaxKmh": 19.8,
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-09",
+          "weatherCode": 3,
+          "weatherText": "Overcast",
+          "tempMaxC": 32.8,
+          "tempMinC": 25.1,
+          "precipMm": 0,
+          "windMaxKmh": 24.2,
           "waveMaxM": null
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-04T12:02:35.138Z",
+  "lastUpdated": "2026-12-05T03:54:24.708Z",
   "timezone": "Asia/Manila",
   "cycloneActive": false,
-  "summary": "Semirara is overcast at 29°C, wind 25 km/h, waves 0.9 m. Calaca is overcast at 26°C, wind 18 km/h, waves 0.5 m. Makati is overcast at 27°C, wind 14 km/h. General Trias is overcast at 26°C, wind 19 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
+  "summary": "Semirara is light drizzle at 30°C, wind 33 km/h, waves 1.1 m. Calaca is light drizzle at 28°C, wind 17 km/h, waves 0.8 m. Makati is partly cloudy at 31°C, wind 22 km/h. General Trias is partly cloudy at 30°C, wind 25 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
   "summarySource": "template",
   "systems": [],
   "sources": [
