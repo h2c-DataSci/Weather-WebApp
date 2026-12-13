@@ -20,3 +20,7 @@ Do not open a public GitHub issue for a vulnerability. There is no private discl
 ## Publish
 
 The Action pushes a normal commit when the briefing changes. It does not force-push and it does not change repository settings. The Pages workflow publishes only the static `dist/client` output.
+
+## Change log
+
+- 2026-12-13: Dependabot alerts fixed by refreshing the lockfile only (no direct dependency ranges changed): `cross-spawn` 7.0.6 → 7.1.2, `minimatch` 10.2.6 → 11.0.13, `seroval` 1.6.9 → 1.9.3. `npm audit` reports 0 vulnerabilities. The Pages build output and the briefing workflow are unchanged. `main` now blocks force-pushes and deletion; the briefing Action pushes normal commits and is not affected.
