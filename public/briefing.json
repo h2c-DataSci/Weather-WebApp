@@ -9,17 +9,17 @@
       "lng": 121.3667,
       "marine": true,
       "current": {
-        "time": "2026-12-31T06:00",
-        "temperatureC": 25.8,
-        "humidityPct": 88,
+        "time": "2026-12-31T08:00",
+        "temperatureC": 27.9,
+        "humidityPct": 76,
         "weatherCode": 0,
         "weatherText": "Clear",
-        "windKmh": 16.1,
-        "windDirDeg": 62,
+        "windKmh": 18.3,
+        "windDirDeg": 51,
         "precipMm": 0,
-        "waveHeightM": 0.6,
-        "wavePeriodS": 3.35,
-        "waveDirDeg": 53
+        "waveHeightM": 0.52,
+        "wavePeriodS": 3.25,
+        "waveDirDeg": 54
       },
       "daily": [
         {
@@ -60,7 +60,7 @@
           "tempMinC": 25.8,
           "precipMm": 0.6,
           "windMaxKmh": 33.4,
-          "waveMaxM": 0.98
+          "waveMaxM": 1.02
         },
         {
           "date": "2027-01-04",
@@ -70,7 +70,7 @@
           "tempMinC": 25.5,
           "precipMm": 1.2,
           "windMaxKmh": 33.9,
-          "waveMaxM": 1.12
+          "waveMaxM": 1.06
         }
       ]
     },
@@ -83,17 +83,17 @@
       "lng": 120.7886,
       "marine": true,
       "current": {
-        "time": "2026-12-31T06:00",
-        "temperatureC": 25.2,
-        "humidityPct": 91,
+        "time": "2026-12-31T08:00",
+        "temperatureC": 27.8,
+        "humidityPct": 78,
         "weatherCode": 0,
         "weatherText": "Clear",
-        "windKmh": 8.9,
-        "windDirDeg": 84,
+        "windKmh": 11.3,
+        "windDirDeg": 89,
         "precipMm": 0,
-        "waveHeightM": 0.4,
-        "wavePeriodS": 3.5,
-        "waveDirDeg": 98
+        "waveHeightM": 0.34,
+        "wavePeriodS": 3.75,
+        "waveDirDeg": 93
       },
       "daily": [
         {
@@ -104,7 +104,7 @@
           "tempMinC": 25.2,
           "precipMm": 0,
           "windMaxKmh": 14.2,
-          "waveMaxM": 0.42
+          "waveMaxM": 0.36
         },
         {
           "date": "2027-01-01",
@@ -114,7 +114,7 @@
           "tempMinC": 24.3,
           "precipMm": 0.2,
           "windMaxKmh": 22.8,
-          "waveMaxM": 0.54
+          "waveMaxM": 0.5
         },
         {
           "date": "2027-01-02",
@@ -124,7 +124,7 @@
           "tempMinC": 24.9,
           "precipMm": 0.3,
           "windMaxKmh": 22.4,
-          "waveMaxM": 0.54
+          "waveMaxM": 0.52
         },
         {
           "date": "2027-01-03",
@@ -144,7 +144,7 @@
           "tempMinC": 25,
           "precipMm": 3.6,
           "windMaxKmh": 25.2,
-          "waveMaxM": 0.62
+          "waveMaxM": 0.6
         }
       ]
     },
@@ -157,13 +157,13 @@
       "lng": 121.0327,
       "marine": false,
       "current": {
-        "time": "2026-12-31T06:00",
-        "temperatureC": 25.5,
-        "humidityPct": 87,
+        "time": "2026-12-31T08:00",
+        "temperatureC": 27,
+        "humidityPct": 76,
         "weatherCode": 0,
         "weatherText": "Clear",
-        "windKmh": 6.6,
-        "windDirDeg": 77,
+        "windKmh": 5.1,
+        "windDirDeg": 72,
         "precipMm": 0,
         "waveHeightM": null,
         "wavePeriodS": null,
@@ -231,13 +231,13 @@
       "lng": 120.882,
       "marine": false,
       "current": {
-        "time": "2026-12-31T06:00",
-        "temperatureC": 26.2,
-        "humidityPct": 85,
-        "weatherCode": 1,
-        "weatherText": "Mainly clear",
-        "windKmh": 9.5,
-        "windDirDeg": 92,
+        "time": "2026-12-31T08:00",
+        "temperatureC": 28,
+        "humidityPct": 75,
+        "weatherCode": 0,
+        "weatherText": "Clear",
+        "windKmh": 12,
+        "windDirDeg": 82,
         "precipMm": 0,
         "waveHeightM": null,
         "wavePeriodS": null,
@@ -297,10 +297,10 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-30T22:00:54.535Z",
+  "lastUpdated": "2026-12-31T00:11:57.805Z",
   "timezone": "Asia/Manila",
   "cycloneActive": false,
-  "summary": "Semirara is clear at 26°C, wind 16 km/h, waves 0.6 m. Calaca is clear at 25°C, wind 9 km/h, waves 0.4 m. Makati is clear at 26°C, wind 7 km/h. General Trias is mainly clear at 26°C, wind 10 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
+  "summary": "Semirara is clear at 28°C, wind 18 km/h, waves 0.5 m. Calaca is clear at 28°C, wind 11 km/h, waves 0.3 m. Makati is clear at 27°C, wind 5 km/h. General Trias is clear at 28°C, wind 12 km/h. No JMA, JTWC, or GDACS system is inside the PAR watch box or forecast to enter it.",
   "summarySource": "template",
   "systems": [],
   "sources": [
